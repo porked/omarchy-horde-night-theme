@@ -1,0 +1,54 @@
+# Horde Night: the same banner after dark — deeper, richer brown-black, a more
+# saturated ember orange instead of blood red, and warmer text. Pairs with the
+# night grade of the animated background and the night-graded stills in
+# backgrounds/.
+#
+# Deeper than the day theme on every surface: the background sits at #060302,
+# the ANSI hues are pulled towards their saturated ends so they still read as
+# colour rather than pastel on the near-black paper, and the text tones are
+# lifted slightly to keep foreground contrast at 16.9:1.
+mode = "dark"
+
+accent = "#e9701f"
+selection = "#4a1e0e"
+muted = "#9a7a5f"
+
+background = "#060302"
+dark_background = "#030201"
+darker_background = "#020101"
+lighter_background = "#22120a"
+
+foreground = "#f6e7d0"
+dark_foreground = "#b89b7f"
+light_foreground = "#e0c8a6"
+bright_foreground = "#fdf4e4"
+
+# Ember-to-bronze trim, deepened with the rest: darker ends, same 80% alpha.
+hyprland_active_border = "rgba(c25f28d0) rgba(c08c46d0)"
+hyprland_inactive_border = "rgba(331a108f)"
+
+# App icons: the softened set taken a step deeper, so the dock sits in the
+# near-black instead of glowing on it.
+icon_main = "#a83224"
+icon_main_end = "#7c2317"
+icon_mark = "#b98a63"
+icon_paper = "#e5cfae"
+icon_edge = "#7d6250"
+icon_red = "#942a1d"
+icon_orange = "#c47b3f"
+
+red = "#dc4f37"
+orange = "#e57d26"
+yellow = "#eab84f"
+green = "#8fb15c"
+cyan = "#5ea89f"
+blue = "#8299c6"
+magenta = "#b57fc0"
+brown = "#8e6035"
+
+bright_red = "#ef6a50"
+bright_yellow = "#f6d07e"
+bright_green = "#a8cb7d"
+bright_cyan = "#83c4ba"
+bright_blue = "#a3b8dd"
+bright_magenta = "#c99ad2"
