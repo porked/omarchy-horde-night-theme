@@ -19,3 +19,9 @@ The stills are regraded from the same sources as the day theme, plus the
 nightwood scene, so a still matches the night video. They are cropped and
 graded, never redrawn; each source was chosen for a Horde scene without
 baked-in game logos.
+
+## Licence
+
+The theme files (palette, scripts, docs) are under the MIT licence, see `LICENSE`.
+The artwork listed above is not covered by it: it is World of Warcraft fan art
+from Wallhaven, © Blizzard Entertainment, kept here for a personal desktop theme.
