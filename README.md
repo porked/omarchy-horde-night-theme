@@ -56,7 +56,8 @@ bash ~/.config/omarchy/themes/horde/extras/install-timeofday.sh
 Horde by day, Horde Night after 19:00. Change the hours at the top of
 `~/.local/bin/horde-timeofday`, remove with `extras/uninstall-timeofday.sh`.
 
-## Credits
+## Credits and licences
 
-Artwork from Wallhaven (World of Warcraft fan art, © Blizzard Entertainment); see
-`CREDITS.md` for each source. The palette and scripts are free to reuse.
+The theme files are under the MIT licence (`LICENSE`). The artwork is not covered
+by it: the backgrounds are World of Warcraft fan art from Wallhaven
+(© Blizzard Entertainment), and `CREDITS.md` lists each source.
