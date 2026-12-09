@@ -39,7 +39,7 @@ video's 0.80, and carry the video's vignette and grain.
 ## Install
 
 ```bash
-omarchy theme install https://github.com/polivkadev/omarchy-horde-night-theme.git
+omarchy theme install https://github.com/porked/omarchy-horde-night-theme.git
 omarchy theme set horde-night
 ```
 
